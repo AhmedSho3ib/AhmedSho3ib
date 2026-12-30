@@ -1,32 +1,20 @@
-# About Me:
-💡 Junior Data Scientist, experienced in machine learning, deep learning, and building end-to-end data solutions with Python<br>🚀 Currently developing ML models, and AI applications using Scikit-learn, TensorFlow and modern data tools.<br>
+# Hi, I'm Ahmed Shoaib
 
+I'm an AI Engineer at [SustainGRC](https://www.sustaingrc.com/). I build RAG systems, AI agents, and LLM-powered automation, and take them from prototype to production.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ahmedshoaib) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Sho3ib__1) 
+[Portfolio](https://ahmedshoaib.me) | [CV](https://ahmedshoaib.me/Ahmed_Shoaib_AI_Engineer_CV.pdf) | [LinkedIn](https://www.linkedin.com/in/ahmedshoaib/) | [Kaggle](https://www.kaggle.com/ahmedsho3ib) | [X](https://x.com/Sho3ib__1) | [Email](mailto:ahmedsho3ib1@gmail.com)
 
-# 🔧 Technical Skills:
-**🧠 Languages:** Python, C++, Java, SQL<br>
-**🚀 Frameworks & Libraries:** Scikit-learn, TensorFlow, OpenCV, Streamlit, Plotly, NumPy, Pandas, Matplotlib,
-Seaborn<br>
-**🛠️ Tools & Environments:** Jupyter Notebook, VS Code, Git, GitHub, FastAPI, Uvicorn, Python-dotenv,
-Python-multipart<br>
-**💻 Skills & Techniques:** Data Analysis, Machine Learning, Deep Learning, Data
-Cleaning & Wrangling, Time-Series Analysis, Web Scraping<br>
-**🤝 Soft Skills:** Problem Solving, Analytical Thinking, Teamwork, Communication, Time Management, Adaptability
+## Projects
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=AhmedSho3ib&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=AhmedSho3ib&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedSho3ib&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [RAG Chatbot](https://github.com/AhmedSho3ib/RAG-Chatbot) | A chatbot API that answers questions from your own knowledge base | FastAPI, Qdrant, LLMs |
+| [AI Procurement Agent](https://github.com/AhmedSho3ib/AI-Procurement-Agent) | Four agents that turn product requirements into ranked buying recommendations | CrewAI, Python |
+| [Shoaib MCP](https://github.com/AhmedSho3ib/shoaib-mcp) | An MCP server that gives AI clients web search and product extraction tools | Python, Tavily, ScrapeGraph |
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=AhmedSho3ib&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+## Skills
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
----
-[![](https://visitcount.itsvg.in/api?id=AhmedSho3ib&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- **AI:** LLMs, RAG, agentic AI, fine-tuning, prompt engineering, semantic and vector search, machine learning, deep learning, NLP
+- **Frameworks and libraries:** FastAPI, CrewAI, LangChain, Pydantic, Scikit-learn, TensorFlow, NumPy, Pandas, OpenCV
+- **Tools:** Docker, Redis, Qdrant, PostgreSQL, Git, OpenAI, Azure OpenAI, Google Gemini, Claude
+- **Languages:** Python, SQL, Java, C++
